@@ -2,7 +2,7 @@
 
 **Name:** Anastasia Akwaako Sakyi  
 **Student ID:** 22482932  
-**Repository:** https://github.com/@akwaako/dcit201-assignment1-java-22482932
+**Repository:** https://github.com/Akwaako/dcit201-assignment1-java-22482932
 
 ## Question 1: Encapsulation
 
